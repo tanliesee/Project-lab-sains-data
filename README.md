@@ -1,5 +1,4 @@
 
-:::writing{variant=“document” title=“README.md – Project Kelompok” id=“73519”}
 
 LAB PEMROGRAMAN – KELOMPOK [NOMOR KELOMPOK]
 
